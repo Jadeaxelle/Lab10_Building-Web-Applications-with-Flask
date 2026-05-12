@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="form-container">
+    <h2>Create an Account</h2>
+    <form method="POST" enctype="multipart/form-data">
+        {{ form.hidden_tag() }} <!-- ADD THIS LINE -->
+        
+        <p>Full Name: {{ form.full_name() }}</p>
+        <p>Email: {{ form.email() }}</p>
+        <p>Password: {{ form.password() }}</p>
+        
+        <!-- Keep your custom file input for the Profile Management exercise -->
+        <p>Profile Picture: <input type="file" name="profile_pix" accept=".jpg,.jpeg,.png"></p>
+        
+        <button type="submit">Sign Up</button>
+    </form>
+</div>
+{% endblock %}
